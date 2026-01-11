@@ -1,0 +1,299 @@
+*{
+    box-sizing: border-box;
+}
+.body{
+    font-family: Roboto Condensed;
+}
+.nav-bar{
+    display: flex;
+    position: fixed;
+    background-color: #0a192f;
+    color: white;
+    height: 43px;
+    width: 100%;
+    border-radius: 7px;
+    justify-content: space-between;
+}
+.nav-link ul{
+    display: flex;
+    list-style: none;
+    gap: 15px;
+    margin-right: 1rem;
+    cursor: pointer;
+}
+.navlinks li{
+    text-decoration: none;
+}
+.nav-link{
+    display: flex;
+    margin-top: 11px
+}
+.hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+    margin-left: 2rem;
+}
+.hamburger span {
+    width: 25px;
+    height: 3px;
+    background-color: white;
+    transition: all 0.3s;
+    border-radius: 3px;
+}
+.section1{
+    background-image: url(images/Abstract\ Futuristic\ White\ and\ Grey\ Geometric\ Tech\ Background.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    width: 100%;
+    padding-top: 7rem;
+}
+.about1{
+    color: #0a192f;
+    text-align: center;
+}
+.about1 h1{
+    font-size: 60px;
+}
+.about1 p{
+    font-size: 14px;
+    color: #777;
+}
+.about-button{
+    text-align: center;
+    padding-top: 5rem;
+}
+.about-button button{
+    background-color: #0a192f;
+    color: whitesmoke;
+    border: solid whitesmoke;
+    padding: 10px 15px;
+}
+.section2{
+    background-color: whitesmoke;
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 100vh;
+    width: 100%;
+}
+.my-services h1{
+    font-size: 50px;
+    padding-top: 1rem;
+    color: #0a192f;
+    text-align: center;
+}
+.service-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    margin: 3rem 5rem;
+    gap: 5px;
+}
+.web-design{
+    border: solid white;
+    background-color: #0a192f;
+    color: whitesmoke;
+    text-align: center;
+    border-radius: 47px;
+    padding: 7px 15px;
+}
+.web-design button{
+    background-color: #0a192f;
+    color: whitesmoke;
+    border: solid whitesmoke;
+    padding: 5px;
+    margin-top: 4rem;
+}
+.web-app{
+    border: solid white;
+    background-color: #0a192f;
+    color: whitesmoke;
+    text-align: center;
+    border-radius: 47px;
+    padding: 7px 15px;
+}
+.web-app button{
+    background-color: #0a192f;
+    color: whitesmoke;
+    border: solid whitesmoke;
+    padding: 5px;
+    margin-top: 4rem;
+}
+.web-maintenance{
+    border: solid white;
+    background-color: #0a192f;
+    color: whitesmoke;
+    text-align: center;
+    border-radius: 47px;
+    padding: 7px 15px;
+}
+.web-maintenance button{
+    background-color: #0a192f;
+    color: whitesmoke;
+    border: solid whitesmoke;
+    padding: 5px;
+    margin-top: 4rem;
+}
+.viewall-button button{
+    background-color: #0a192f;
+    color: whitesmoke;
+    border: solid white;
+    padding: 12px;
+    border-radius: 4px;
+    margin-top: 1rem;
+}
+.section3{
+    background-color: whitesmoke;
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 100vh;
+    width: 100%;
+}
+.web-flex{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin: 2rem 5rem;
+}
+.about-profile img{
+    width: 500px;
+    mix-blend-mode: multiply;
+}
+.abt-me{
+    color: #0a192f;
+    width: 350px;
+}
+.abt-me h2{
+    font-size: 50px;
+    color: #0a192f;
+}
+.web-table{
+    color: white;
+    border-radius: 20px;
+    padding-top: 3rem;
+}
+.web-table table{
+    background-color: #0a192f;
+    border: 1px solid whitesmoke;
+    border-radius: 20px;
+}
+.web-table th,
+td{
+    padding: 5px 10px;
+}
+.resume-button{
+    text-align: end;
+}
+.resume-button button{
+    padding: 10px 15px;
+    background-color: #0a192f;
+    color: whitesmoke;
+    border: solid black;
+    border-radius: 4px;
+}
+.section4 {
+    background-color: whitesmoke;
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 100vh;
+    width: 100%;
+}
+.personal-profile h1 {
+    text-align: center;
+    font-size: 50px;
+    color: #0a192f;
+    padding-top: 1rem;
+}
+.personal-flex {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    padding: 2rem 5rem;
+    align-items: center;
+}
+.profile-img:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.9),
+                0 20px 40px rgba(0, 0, 0, 0.10);
+    transition: 0.3s ease;
+    width: 370px;
+}
+.profile-img {
+    background: #f4f6f8;
+    padding: 20px;
+    border-radius: 16px;
+}
+.profile-img img {
+    width: 350px;
+    border-radius: 12px;
+}
+.personal-work {
+    color: #0a192f;
+}
+.personal-work h1 {
+    font-size: 28px;
+}
+.personal-work h3 {
+    font-size: 15px;
+    font-weight: 100;
+}
+.profile-button {
+    padding: 10px 15px;
+    background-color: #0a192f;
+    color: whitesmoke;
+    border: solid black;
+    border-radius: 4px;
+}
+
+@media (min-width: 360px) and (max-width: 768px) {
+    .hamburger {
+        display: flex;
+    }
+    .navlinks {
+        position: absolute;
+        top: 30px;
+        left: 0;
+        right: 0;
+        background-color: #0a192f;
+        flex-direction: column;
+        gap: 0;
+        max-height: 0;
+        transition: max-height 0.3s ease-out;
+        overflow: hidden;
+    }
+    .navlinks.active {
+        max-height: 300px;
+    }
+    .about1 h1 {
+        font-size: 40px;
+    }
+    .about1 p {
+        font-size: 15px;
+    }
+    .my-services h1 {
+        font-size: 43px;
+    }
+    .service-grid {
+        grid-template-columns: 1fr;
+        margin: 0;
+    }
+    .web-flex {
+        grid-template-columns: 1fr;
+    }
+    .about-profile img {
+        width: 300px;
+    }
+    .personal-flex {
+        grid-template-columns: 1fr;
+        margin: 0;
+        padding: 0;
+    }
+    .personal-work h1 {
+        font-size: 40px;
+    }
+    .personal-work h3 {
+        font-size: 21px;
+    }
+    .profile-button {
+        font-size: 20px;
+    }
+}
